@@ -1,0 +1,14 @@
+## .NET / Visual Studio / Rider / VS Code
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+publish/
+TestResults/
